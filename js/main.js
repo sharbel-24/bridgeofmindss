@@ -194,6 +194,8 @@
     else { menuTl.timeScale(1.6).reverse(); lenis && lenis.start(); }
   };
   burger.addEventListener('click', () => toggleMenu(!menuOpen));
+  const onNavScroll = () => nav.classList.toggle('is-scrolled', (window.scrollY || document.documentElement.scrollTop) > 40);
+  addEventListener('scroll', onNavScroll, { passive: true }); onNavScroll();
   addEventListener('keydown', (e) => { if (e.key === 'Escape') { if (menuOpen) toggleMenu(false); if (reel.classList.contains('is-open')) closeReel(); } });
 
   $$('[data-scroll]').forEach((a) => a.addEventListener('click', (e) => {
@@ -380,7 +382,11 @@
   gsap.from('.contact__circle', { scale: 0, rotate: -90, duration: 1.6, ease: 'elastic.out(1, .6)', scrollTrigger: { trigger: '.contact__circle', start: 'top 90%' } });
   const fw = $('#footWord');
   fw.innerHTML = fw.textContent.split('').map((ch) => `<span>${ch === ' ' ? '&nbsp;' : esc(ch)}</span>`).join('');
-  const fit = () => { fw.style.fontSize = '100px'; const w = fw.scrollWidth; fw.style.fontSize = (100 * fw.parentElement.clientWidth / w) + 'px'; };
+  const fit = () => {
+    fw.style.fontSize = '100px';
+    const w = $$('span', fw).reduce((a, s) => a + s.getBoundingClientRect().width, 0) || 1;
+    fw.style.fontSize = (100 * fw.clientWidth / w * .985).toFixed(2) + 'px';
+  };
   fit(); document.fonts && document.fonts.ready.then(() => { fit(); ScrollTrigger.refresh(); });
   addEventListener('resize', fit);
   gsap.from($$('span', fw), { yPercent: 100, opacity: 0, stagger: .035, duration: 1.4, scrollTrigger: { trigger: '#footer', start: 'top 70%' } });
