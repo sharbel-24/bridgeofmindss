@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bridge of Minds</title>
+<meta name="description" content="Bridge of Minds — Integrated Marketing & Communication agency for the Lebanese and MENA markets. Beirut · Dubai.">
+<meta name="theme-color" content="#07070d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=Instrument+Serif:ital@0;1&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap-grid.min.css">
+<link rel="stylesheet" href="css/main.css">
+<link rel="preload" as="image" href="media/hero.jpg">
+</head>
+<body class="is-loading">
+
+<!-- Preloader -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__name">Bridge of Minds</div>
+  <div class="loader__count"><span id="loaderCount">0</span></div>
+  <div class="loader__bar" id="loaderBar"></div>
+</div>
+
+<!-- Cursor -->
+<div class="cursor" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"><span></span></div>
+
+<!-- Navigation -->
+<header class="nav" id="nav">
+  <a href="#home" class="nav__logo" data-scroll aria-label="Bridge of Minds — home">Bridge of Minds</a>
+  <nav class="nav__links" aria-label="Primary">
+    <a href="#about" data-scroll><span>About</span><span aria-hidden="true">About</span></a>
+    <a href="#services" data-scroll><span>Services</span><span aria-hidden="true">Services</span></a>
+    <a href="#work" data-scroll><span>Work</span><span aria-hidden="true">Work</span></a>
+    <a href="#clients" data-scroll><span>Clients</span><span aria-hidden="true">Clients</span></a>
+    <a href="#contact" data-scroll><span>Contact</span><span aria-hidden="true">Contact</span></a>
+  </nav>
+  <div class="nav__right">
+    <a href="#contact" class="nav__cta" data-scroll data-magnetic>Let's talk ↗</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" data-magnetic>
+      <span class="burger__label">Menu</span><span class="burger__lines"><i></i><i></i></span>
+    </button>
+  </div>
+</header>
+
+<!-- Fullscreen menu -->
+<div class="menu" id="menu" aria-hidden="true">
+  <ul class="menu__list">
+    <li><span class="mask"><a href="#home" data-scroll>Home</a></span></li>
+    <li><span class="mask"><a href="#about" data-scroll>About</a></span></li>
+    <li><span class="mask"><a href="#services" data-scroll>Services</a></span></li>
+    <li><span class="mask"><a href="#work" data-scroll>Work</a></span></li>
+    <li><span class="mask"><a href="#philosophy" data-scroll>Philosophy</a></span></li>
+    <li><span class="mask"><a href="#clients" data-scroll>Clients</a></span></li>
+    <li><span class="mask"><a href="#contact" data-scroll>Contact</a></span></li>
+  </ul>
+  <div class="menu__aside">
+    <div><h4>Beirut</h4><p>Dbayeh, 209 Building, 5th Floor<br>+961 1 568 764</p></div>
+    <div><h4>Dubai</h4><p>Office Building No. 3, Green Community, DIP<br>+971 58 535 8764</p></div>
+    <div><h4>Say hello</h4><p><a href="mailto:info@bridgeofminds.com">info@bridgeofminds.com</a></p></div>
+    <div><h4>Follow</h4><p><a href="https://www.instagram.com/bridgeofminds/">Instagram</a> · <a href="https://www.facebook.com/bridgeofminds/">Facebook</a> · <a href="https://www.linkedin.com/">LinkedIn</a></p></div>
+  </div>
+</div>
+
+<main>
+<!-- 1. Hero -->
+<section class="hero" id="home" data-theme="dark">
+  <div class="hero__media" id="heroMedia">
+    <video id="heroVideo" src="media/hero.mp4" poster="media/hero.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
+  </div>
+  <div class="hero__scroll">Scroll to explore</div>
+  <div class="hero__inner">
+    <h1 class="hero__title" aria-label="Bridge of Minds">
+      <span class="line" data-hero-line="l"><span>Bridge</span></span>
+      <span class="line line--right" data-hero-line="r"><span>of <span class="serif">Minds</span></span></span>
+    </h1>
+    <div class="hero__meta" data-hero-meta>
+      <p>Integrated Marketing &amp; Communication agency, harmonious with all the major industries in the Lebanese &amp; MENA markets.</p>
+      <span class="hero__loc">Beirut — Dubai · Since 2016</span>
+      <button class="hero__reel" id="reelOpen" data-cursor="Play" data-magnetic><span class="dot" aria-hidden="true">▶</span>Play reel</button>
+    </div>
+  </div>
+</section>
+
+<!-- 2. About -->
+<section class="section about wrap" id="about" data-theme="light">
+  <span class="label">About Bridge of Minds</span>
+  <p class="about__statement" id="statement">Bridge of Minds is shaped by a determined team from various backgrounds, supporting each other to make impossible things happen.</p>
+
+  <div class="about__grid">
+    <figure class="about__founder"  style="margin:0">
+      <video src="media/hero.mp4" muted loop playsinline autoplay preload="none" aria-hidden="true" data-speed="-0.12" style="transform:scale(1.3)"></video>
+      <blockquote>“How we get there, is in Bridge of Minds’ distinctive approach.”</blockquote>
+      <figcaption class="cap"><b>Marina Araigy</b><span>Founder</span></figcaption>
+    </figure>
+    <div class="about__copy">
+      <p data-reveal>We are an integrated marketing &amp; communication agency, built between Beirut and Dubai and fluent in the industries that shape the Lebanese and MENA markets.</p>
+      <p data-reveal>Our unique, holistic and inclusive approach brings high-end marketing, communications and branding strategies together — so every brand we touch speaks with one voice, and a human one.</p>
+      <a href="#services" class="btn" data-scroll data-magnetic>What we do <span class="arrow">→</span></a>
+      <div class="stats">
+        <div><b data-count="2016">2016</b><span>Founded in Beirut</span></div>
+        <div><b data-count="85" data-suffix="+">85+</b><span>Brands served</span></div>
+        <div><b data-count="2">2</b><span>Offices — Beirut &amp; Dubai</span></div>
+        <div><b>MENA</b><span>Markets we move</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Services -->
+<section class="section services wrap" id="services" data-theme="dark">
+  <div class="section-head">
+    <div><span class="label">Services</span><h2 data-split>What we <span class="serif">do</span></h2></div>
+    <p data-reveal>High-end marketing, communications and branding — delivered as one integrated practice.</p>
+  </div>
+  <ul class="services__list" id="services-list"></ul>
+  <p class="note">Service descriptions are template copy written from Bridge of Minds’ public positioning — confirm before launch.</p>
+</section>
+<div class="follower" id="follower" aria-hidden="true"><video muted loop playsinline preload="none"></video></div>
+
+<!-- 4. Work -->
+<section class="work" id="work" data-theme="dark">
+  <div class="work__pin" id="workPin">
+    <div class="work__track" id="workTrack" tabindex="0" aria-label="Selected work">
+      <div class="work__intro">
+        <span class="label">Selected work</span>
+        <h2 data-split>Brands we’ve <span class="serif">bridged</span></h2>
+        <p data-reveal>Hospitality, wellness, beauty, food, education and tech — a few of the partners we’ve told stories for. Hover a project to play its preview.</p>
+        <p class="note">Preview loops are placeholders — swap in real campaign films.</p>
+      </div>
+      <!-- cards injected by JS -->
+      <div class="work__end">
+        <h3>Your brand <span class="serif">next?</span></h3>
+        <a href="#contact" class="btn btn--solid" data-scroll data-magnetic>Start a project <span class="arrow">→</span></a>
+      </div>
+    </div>
+  </div>
+  <div class="progress" aria-hidden="true"><i id="workProgress"></i></div>
+  <div class="work__nav"><button id="workPrev" aria-label="Previous project">←</button><button id="workNext" aria-label="Next project">→</button></div>
+</section>
+
+<!-- 5. Philosophy -->
+<section class="section philosophy" id="philosophy" data-theme="dark">
+  <div class="philosophy__gl" id="gl" aria-hidden="true"></div>
+  <div class="philosophy__inner wrap">
+    <span class="label">Our philosophy</span>
+    <p class="philosophy__lead" data-split>A unique, holistic &amp; <span class="serif">inclusive</span> approach to high-end marketing, communications &amp; branding.</p>
+    <div class="philosophy__pillars">
+      <div class="philosophy__pillar" data-reveal><h3>Holistic</h3><p>Strategy, creative, PR and digital move as one team, so every touchpoint tells the same story.</p></div>
+      <div class="philosophy__pillar" data-reveal><h3>Inclusive</h3><p>People from various backgrounds, supporting each other, in harmony with every major industry we serve.</p></div>
+      <div class="philosophy__pillar" data-reveal><h3>Determined</h3><p>We exist to make impossible things happen — and to keep raising the bar for the brands that trust us.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. Clients -->
+<section class="section clients" id="clients" data-theme="light">
+  <div class="clients__marquee" aria-hidden="true">
+    <div class="clients__row" data-marquee="1"></div>
+    <div class="clients__row clients__row--outline" data-marquee="-1"></div>
+  </div>
+  <div class="wrap">
+    <div class="section-head">
+      <div><span class="label">Clients &amp; partners</span><h2 data-split>In good <span class="serif">company</span></h2></div>
+      <p data-reveal>From five-star hospitality to dermocosmetics, education and tech — more than 85 brands across Lebanon and the GCC.</p>
+    </div>
+    <div class="clients__grid" id="clientGrid"></div>
+
+    <div class="quotes">
+      <div>
+        <span class="label">Kind words</span>
+        <div class="quotes__ctrl"><button id="qPrev" aria-label="Previous testimonial" data-magnetic>←</button><button id="qNext" aria-label="Next testimonial" data-magnetic>→</button></div>
+      </div>
+      <div class="quotes__stage" id="quotes" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Contact -->
+<section class="section contact wrap" id="contact" data-theme="dark">
+  <span class="label">Contact</span>
+  <h2 class="contact__big" data-split>Let’s make the <span class="serif">impossible</span> happen</h2>
+  <div class="contact__cta-wrap"><a href="mailto:info@bridgeofminds.com" class="contact__circle" data-magnetic data-cursor="Email">Start a<br>project ↗</a></div>
+
+  <div class="row g-4 g-lg-5 contact__row">
+    <div class="col-lg-5">
+      <div class="contact__offices">
+        <div><h4>Beirut, Lebanon</h4><p>Dbayeh, 209 Building, 5th Floor<br><a href="tel:+9611568764">+961 1 568 764</a></p></div>
+        <div><h4>Dubai, UAE</h4><p>Office Building No. 3, Green Community, DIP<br><a href="tel:+971585358764">+971 58 535 8764</a></p></div>
+        <div><h4>Email</h4><p><a href="mailto:info@bridgeofminds.com">info@bridgeofminds.com</a></p></div>
+      </div>
+    </div>
+    <div class="col-lg-7">
+      <form class="form" id="form" novalidate>
+        <div class="row g-3">
+          <div class="col-md-6 field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></div>
+          <div class="col-md-6 field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+        </div>
+        <div class="field"><label for="f-company">Company / brand</label><input id="f-company" name="company" autocomplete="organization"></div>
+        <div class="field">
+          <label>I’m interested in</label>
+          <div class="chips">
+            <label class="chip"><input type="checkbox" name="need" value="Branding"><span>Branding</span></label>
+            <label class="chip"><input type="checkbox" name="need" value="Integrated marketing"><span>Integrated marketing</span></label>
+            <label class="chip"><input type="checkbox" name="need" value="PR"><span>PR &amp; communications</span></label>
+            <label class="chip"><input type="checkbox" name="need" value="Digital"><span>Digital &amp; social</span></label>
+            <label class="chip"><input type="checkbox" name="need" value="Content"><span>Content</span></label>
+          </div>
+        </div>
+        <div class="field"><label for="f-msg">Tell us about your project</label><textarea id="f-msg" name="message" required></textarea></div>
+        <div><button type="submit" class="btn btn--solid" data-magnetic>Send message <span class="arrow">→</span></button></div>
+        <p class="form__status" id="formStatus" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- 8. Footer -->
+<footer class="footer" id="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div><h4>Beirut</h4><div class="footer__time" data-tz="Asia/Beirut">--:--</div></div>
+      <div><h4>Dubai</h4><div class="footer__time" data-tz="Asia/Dubai">--:--</div></div>
+      <div><h4>Explore</h4><ul><li><a href="#about" data-scroll>About</a></li><li><a href="#services" data-scroll>Services</a></li><li><a href="#work" data-scroll>Work</a></li><li><a href="#clients" data-scroll>Clients</a></li></ul></div>
+      <div><h4>Follow</h4><ul><li><a href="https://www.instagram.com/bridgeofminds/">Instagram</a></li><li><a href="https://www.facebook.com/bridgeofminds/">Facebook</a></li><li><a href="https://www.linkedin.com/">LinkedIn</a></li><li><a href="mailto:info@bridgeofminds.com">info@bridgeofminds.com</a></li></ul></div>
+    </div>
+    <div class="footer__word" id="footWord" aria-hidden="true">Bridge of Minds</div>
+    <div class="footer__bottom">
+      <span>© <span id="year">2026</span> Bridge of Minds. All rights reserved.</span>
+      <a href="#home" class="footer__top" data-scroll data-magnetic>Back to top ↑</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Reel modal -->
+<div class="reel" id="reel" role="dialog" aria-modal="true" aria-label="Showreel">
+  <button class="reel__close" id="reelClose">Close ✕</button>
+  <video id="reelVideo" playsinline controls muted loop preload="none" poster="media/hero.jpg"></video>
+  <span class="reel__note">Placeholder reel — replace media/hero.mp4 with the agency showreel.</span>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/main.js"></script>
+<script>setTimeout(function(){if(!window.__bomReady){var l=document.getElementById('loader');if(l)l.remove();document.body.classList.remove('is-loading');}},5000);</script>
+</body>
+</html>
