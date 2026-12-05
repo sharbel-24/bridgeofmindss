@@ -100,8 +100,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 // ---------- Navigation ----------
 .nav {
   position: fixed; inset: 0 0 auto; z-index: 100; display: flex; align-items: center; justify-content: space-between; gap: 20px;
-  padding: 22px $pad; color: $bone; mix-blend-mode: difference;
-  transition: transform .6s $ease;
+  padding: 22px $pad; color: var(--fg);
+  transition: transform .6s $ease, color .9s $ease, background-color .5s $ease, padding .5s $ease;
   &.is-hidden { transform: translateY(-110%); }
   &__logo { font-weight: 800; font-stretch: 125%; font-size: 15px; letter-spacing: -.01em; text-transform: uppercase; line-height: 1; white-space: nowrap; }
   &__links {
@@ -411,7 +411,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   &__word {
     margin: clamp(60px, 8vw, 120px) 0 0; font-weight: 800; font-stretch: 125%; text-transform: uppercase; letter-spacing: -.055em; line-height: .78;
     font-size: 11.6vw; white-space: nowrap; display: flex; justify-content: space-between;
-    span { display: inline-block; }
+    span { display: inline-block; flex: none; }
   }
   &__bottom { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; margin-top: 26px; font-size: 13px; opacity: .8; }
   &__top { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; }
@@ -427,10 +427,16 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   &__note { position: absolute; bottom: 22px; left: $pad; font-size: 13px; color: $bone; opacity: .6; }
 }
 
-body.menu-open .nav { mix-blend-mode: normal; }
+body.menu-open .nav { color: $bone; background: transparent !important; backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
 
 // ---------- Theming per section (set by ScrollTrigger) ----------
 body.theme-light { --bg: #{$bone}; --fg: #{$ink}; --line: #{$line-light}; }
+
+// ---------- Mobile + iOS fixes ----------
+.ico { display: inline-block; width: .78em; height: .78em; vertical-align: -.04em; flex: none; }
+.ico--play { width: 18px; height: 18px; margin-left: 3px; }
+.nav.is-scrolled { background: rgba(7, 7, 13, .72); background: color-mix(in srgb, var(--bg) 78%, transparent); backdrop-filter: blur(14px) saturate(1.4); -webkit-backdrop-filter: blur(14px) saturate(1.4); padding-block: 14px; }
+@media (hover: none), (pointer: coarse) { .cursor, .cursor-ring { display: none !important; } }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
